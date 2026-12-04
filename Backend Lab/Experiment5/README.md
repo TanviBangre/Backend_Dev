@@ -135,7 +135,7 @@ This demonstrates how object properties can be added, accessed, and modified.
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/ritkritig/BackendDevelopment.git
+git clone https://github.com/Tanvig/BackendDevelopment.git
 ```
 
 2. Navigate to:
@@ -167,7 +167,7 @@ After completing this experiment, we are able to:
 
 ## Repository
 
-[BackendDevelopment Repository](https://github.com/ritkritig/BackendDevelopment)
+[BackendDevelopment Repository](https://github.com/Tanvig/BackendDevelopment)
 
 ---
 

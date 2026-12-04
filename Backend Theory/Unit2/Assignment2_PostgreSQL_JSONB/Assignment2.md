@@ -21,7 +21,7 @@ For example:
 
 ```json
 {
-  "name": "Ritkriti",
+  "name": "Tanvi",
   "age": 21,
   "skills": ["Java", "Python", "React"]
 }
@@ -55,7 +55,7 @@ Now we can store JSON documents inside the `user_data` column.
 INSERT INTO users (user_data)
 VALUES (
     '{
-        "name": "Ritkriti",
+        "name": "Tanvi",
         "age": 21,
         "skills": ["Java", "Python", "React"]
     }'
@@ -89,7 +89,7 @@ For example:
 
 ```json
 {
-  "name": "Ritkriti",
+  "name": "Tanvi",
   "age": 21,
   "skills": ["Java", "Python"]
 }
@@ -101,7 +101,7 @@ In PostgreSQL, we can store essentially the same document inside a JSONB column:
 INSERT INTO users (user_data)
 VALUES (
     '{
-        "name": "Ritkriti",
+        "name": "Tanvi",
         "age": 21,
         "skills": ["Java", "Python"]
     }'
@@ -130,7 +130,7 @@ Suppose our data is:
 
 ```json
 {
-  "name": "Ritkriti",
+  "name": "Tanvi",
   "age": 21,
   "skills": ["Java", "Python"]
 }
@@ -146,7 +146,7 @@ FROM users;
 The result will be:
 
 ```text
-Ritkriti
+Tanvi
 ```
 
 The `->` operator returns JSON, while `->>` returns the value as text.
@@ -174,7 +174,7 @@ For example:
 
 ```json
 {
-  "name": "Ritkriti",
+  "name": "Tanvi",
   "address": {
     "city": "Dehradun",
     "country": "India"
@@ -208,7 +208,7 @@ For example:
 ```sql
 SELECT *
 FROM users
-WHERE user_data->>'name' = 'Ritkriti';
+WHERE user_data->>'name' = 'Tanvi';
 ```
 
 We can search nested values too:
@@ -224,7 +224,7 @@ PostgreSQL also provides the `@>` operator for checking whether JSONB contains s
 ```sql
 SELECT *
 FROM users
-WHERE user_data @> '{"name": "Ritkriti"}';
+WHERE user_data @> '{"name": "Tanvi"}';
 ```
 
 This makes JSONB quite powerful for document-style queries.
@@ -239,7 +239,7 @@ For example:
 
 ```json
 {
-  "name": "Ritkriti",
+  "name": "Tanvi",
   "skills": ["Java", "Python", "React"]
 }
 ```
@@ -269,7 +269,7 @@ SET user_data = jsonb_set(
     '{age}',
     '22'
 )
-WHERE user_data->>'name' = 'Ritkriti';
+WHERE user_data->>'name' = 'Tanvi';
 ```
 
 We can also add a new field:
@@ -277,14 +277,14 @@ We can also add a new field:
 ```sql
 UPDATE users
 SET user_data = user_data || '{"department": "CSE"}'
-WHERE user_data->>'name' = 'Ritkriti';
+WHERE user_data->>'name' = 'Tanvi';
 ```
 
 Now the document can contain:
 
 ```json
 {
-  "name": "Ritkriti",
+  "name": "Tanvi",
   "age": 22,
   "department": "CSE"
 }
@@ -359,7 +359,7 @@ For example:
 
 ```json
 {
-  "name": "Ritkriti",
+  "name": "Tanvi",
   "skills": ["Java", "Python"]
 }
 ```

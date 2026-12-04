@@ -627,4 +627,4 @@ Backend fundamentals, web frameworks, APIs, state management and server-side ren
 
 ## 👩‍💻 Author
 
-**Ritkriti Goyal**
+**Tanvi Bangre**

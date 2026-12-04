@@ -557,7 +557,7 @@ npm --version
 ## 1. Clone the Repository
 
 ```bash
-git clone https://github.com/ritkritig/BackendDevelopment.git
+git clone https://github.com/Tanvig/BackendDevelopment.git
 ```
 
 Navigate to Experiment 12:
@@ -688,6 +688,6 @@ After completing this experiment, I was able to:
 
 ## 👩‍💻 Author
 
-**Ritkriti Goyal**
+**Tanvi Bangre**
 
 Backend Development Lab — Experiment 12

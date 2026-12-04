@@ -883,6 +883,6 @@ Practical implementations covering **web development, responsive design, JavaScr
 
 ## 👩‍💻 Author
 
-**Ritkriti Goyal**
+**Tanvi Bangre**
 
 This repository represents hands-on coursework and experimentation carried out while learning and applying web and backend development concepts.

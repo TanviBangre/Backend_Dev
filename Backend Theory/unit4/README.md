@@ -571,4 +571,4 @@ Docker, containerization and deployment of a FastAPI backend application.
 
 ## 👩‍💻 Author
 
-**Ritkriti Goyal**
+**Tanvi Bangre**
